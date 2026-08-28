@@ -26,7 +26,9 @@ function App() {
           eyebrow="THE PEOPLE BEHIND IT"
           title="Meet the team"
           members={team}
-        /> */}
+        />
+        Hi Ashish 
+        */}
 
         <Footer />
       </CircuitBoardBackground>
